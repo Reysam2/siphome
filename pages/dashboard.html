@@ -70,7 +70,7 @@
       <section class="main__side-nav-blk">
         <nav class="main__side-nav">
           <ul class="side-nav__list">
-            <li class="side-nav__list-item">
+            <li class="side-nav__list-item" id="dashboard">
               <div class="svg-blk icon__dashboard-blk">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -88,7 +88,7 @@
               <a class="side-nav__link" href="#"> Dashboard </a>
             </li>
 
-            <li class="side-nav__list-item">
+            <li class="side-nav__list-item" id="account">
               <div class="svg-blk icon__account-blk">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -105,7 +105,7 @@
               <a class="side-nav__link" href="#account"> Account </a>
             </li>
 
-            <li class="side-nav__list-item">
+            <li class="side-nav__list-item" id="notification">
               <div class="svg-blk icon__notification-blk">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -123,7 +123,7 @@
               <a class="side-nav__link" href="#">Notifications</a>
             </li>
 
-            <li class="side-nav__list-item">
+            <li class="side-nav__list-item" id="billing">
               <div class="svg-blk icon__billing-blk">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -218,8 +218,8 @@
       </section>
 
       <!-- Account -->
-      <section class="main__user-account-info-blk dashboard-content-block">
-        <section class="user__account-info-blk" id="account">
+      <section class="main__user-account-info-blk dashboard-content-block" id="account-page">
+        <section class="user__account-info-blk">
           <section class="account__heading-img-blk">
             <div class="account__heading-blk">
               <h2 class="account__heading">Personal Information</h2>
@@ -268,7 +268,7 @@
       </section>
 
       <!-- Notification -->
-      <section class="main__notification-blk dashboard-content-block">
+      <section class="main__notification-blk dashboard-content-block" id="notification-page">
         <section class="main__notification">
           <div class="notification__icon-info-blk">
             <div class="notification__icon-blk">
@@ -777,7 +777,7 @@
       </section>
 
       <!-- Billing -->
-      <section class="main__billing-info-blk dashboard-content-block">
+      <section class="main__billing-info-blk dashboard-content-block" id="billing-page">
         <section class="billing__active-plan-blk">
           <div class="billing__active-plan">
             <div class="active-plan__heading-type-blk">
@@ -1039,5 +1039,7 @@
         </section>
       </section>
     </main>
+
+    <script src="/js/dashboard-script.js"></script>
   </body>
 </html>

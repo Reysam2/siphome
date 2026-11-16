@@ -5,6 +5,7 @@
   overflow: hidden;
 }
 
+
 /* HEADER */
 .header {
   width: 100%;
@@ -192,7 +193,7 @@
   /* border: var(--outline); */
   padding: 3%;
   background: var(--primary-clr-white);
-  display: none
+  display: none;
 }
 
 .user__account-info-blk {
@@ -554,6 +555,7 @@
   background-color: var(--primary-clr-gray-50);
   border-left: 0.2rem solid var(--primary-clr-ash);
   place-items: center;
+  display: none;
 }
 
 .billing__active-plan-blk {
@@ -812,4 +814,13 @@
 
 .history-box__print-img:active {
   scale: 1;
+}
+
+
+
+/* Cascaded Utilities */
+.dashboard-active-page {
+  display: block;
+  transition: all 0.125s ease-out
+  
 }
