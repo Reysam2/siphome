@@ -48,6 +48,9 @@ textarea {
   --primary-clr-glass-white: #EFF6FF;
   --soft-steel-gray: #E0E5EB;
   --primary-bg-gradient: linear-gradient(30deg, var(--primary-clr-green), var(--primary-clr-blue), var(--primary-clr-red));
+  --secondary-bg-gradient: linear-gradient(oklch(45.282% 0.25724 269.907), oklab(41.702% 0.08107 -0.20974));
+  --primary-bg-white: oklab(1 0 5.96046e-8 / 0.1)
+  
 }
 
 /* UTILITY CLASSES */

@@ -184,6 +184,91 @@
 
 }
 
+/* HOME */
+
+.main__user-home-info-blk {
+  width: 100%;
+  /* background-color: red; */
+  padding: 3%;
+
+}
+
+.user__home-info-blk {
+  min-height: 28rem;
+  width: 100%;
+  /* background: yellow; */
+  display: grid;
+  grid-template-columns: 2fr 1.3fr;
+  padding: 3%;
+  color: var(--primary-clr-white);
+  font-size: 1.7rem;
+  border-radius: 4rem;
+  background: var(--secondary-bg-gradient);
+  box-shadow: 0.2rem 0.2rem 0.3rem rgba(0, 0, 0, 0.6);
+}
+
+.user__home-info {
+  width: 100%;
+  min-height: 25rem;
+  /* background-color: pink; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 5% 2%;
+}
+
+.current-temp {
+  font-size: 2rem;
+}
+
+.user__salutation-blk {}
+
+.user__salutation-heading {
+  font-size: 3.2rem;
+  color: var(--primary-clr-white);
+  font-weight: 600;
+  margin-bottom: 1rem
+}
+
+.user__weather-info-blk {
+  display: flex;
+  align-items: center;
+  /* background-color: orange; */
+  gap: 1rem;
+  margin-top: 2rem;
+  /* margin-left: 1.5rem; */
+  background: var(--primary-bg-white);
+  padding: 3%;
+  border-radius: 2rem;
+}
+
+.current-temp {
+  font-size: 2.5rem;
+}
+
+.weather__info-heading {
+  font-size: 1.8rem;
+  color: var(--primary-clr-white);
+  font-weight: 700;
+}
+
+.weather__info-text {
+  font-size: 1.5rem;
+  ;
+}
+
+.user__home-reference-blk {
+  display: grid;
+  place-items: center;
+  border-radius: 3rem;
+  overflow: hidden;
+}
+
+.user__home-reference {
+  height: 100%;
+  width: 100%;
+}
+
 /* ACCOUNT */
 .main__user-account-info-blk {
   display: flex;
@@ -822,5 +907,4 @@
 .dashboard-active-page {
   display: block;
   transition: all 0.125s ease-out
-  
 }
