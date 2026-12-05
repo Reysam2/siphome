@@ -52,11 +52,11 @@
           </div>
         </div>
       </section>
-
+      <!-- 
       <section class="header__user-welcome-blk">
         <p class="user__welcome-text">Welcome back, Alice</p>
         <p class="user__last-online-state">Last online 20 June, 2025</p>
-      </section>
+      </section> -->
 
       <section class="user__icon-info-blk">
         <div class="user__icon-blk">img</div>
@@ -70,7 +70,7 @@
       <section class="main__side-nav-blk">
         <nav class="main__side-nav">
           <ul class="side-nav__list">
-            <li class="side-nav__list-item">
+            <li class="side-nav__list-item" id="dashboard">
               <div class="svg-blk icon__dashboard-blk">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -88,7 +88,7 @@
               <a class="side-nav__link" href="#"> Dashboard </a>
             </li>
 
-            <li class="side-nav__list-item">
+            <li class="side-nav__list-item" id="account">
               <div class="svg-blk icon__account-blk">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -105,7 +105,7 @@
               <a class="side-nav__link" href="#account"> Account </a>
             </li>
 
-            <li class="side-nav__list-item">
+            <li class="side-nav__list-item" id="notification">
               <div class="svg-blk icon__notification-blk">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -123,7 +123,7 @@
               <a class="side-nav__link" href="#">Notifications</a>
             </li>
 
-            <li class="side-nav__list-item">
+            <li class="side-nav__list-item" id="billing">
               <div class="svg-blk icon__billing-blk">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -217,9 +217,397 @@
         </nav>
       </section>
 
+      <!-- Home -->
+      <section
+        class="main__user-home-info-blk dashboard-content-block"
+        id="home-page"
+      >
+        <div class="user__home-info-blk">
+          <div class="user__home-info">
+            <div class="user__salutation-blk">
+              <p class="user__salutation-heading">Good morning, Alice</p>
+
+              <p class="user__salutation-text">
+                The air quality is good and fresh. You can go out today.
+              </p>
+            </div>
+
+            <div class="user__weather-info-blk">
+              <div class="weather__info-blk">
+                <p class="weather-temperature current-temp">28C</p>
+              </div>
+              <div class="weather__info">
+                <p class="weather__info-heading">Outdoor Temperature</p>
+                <p class="weather__info-text">
+                  Thermal sensation <span class="weather-temperature">28C</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="user__home-reference-blk">
+            <img
+              class="user__home-reference"
+              src="/assets/design/smart-home-pic.jpg"
+              alt="This contains the picture"
+            />
+          </div>
+        </div>
+
+        <div class="user__device-control-board-blk">
+          <div class="device__control-board-rooms">
+            <div class="device__control-board-heading-blk">
+              <p class="device__control-board-heading">Rooms</p>
+            </div>
+            <div class="device__control-box-blk">
+              <div class="device__control-box">
+                <div class="control-box__room-logo-name-blk">
+                  <div class="control-box__img-blk">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-sofa size-4"
+                    >
+                      <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path>
+                      <path
+                        d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"
+                      ></path>
+                      <path d="M4 18v2"></path>
+                      <path d="M20 18v2"></path>
+                      <path d="M12 4v9"></path>
+                    </svg>
+                  </div>
+                  <p class="control-box__heading">Living Room</p>
+                  <div class="control-box__action-menu-blk">
+                    <svg
+                      class="control-box__ellipsis-vertical"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="1"></circle>
+                      <circle cx="12" cy="5" r="1"></circle>
+                      <circle cx="12" cy="19" r="1"></circle>
+                    </svg>
+                  </div>
+                </div>
+                <div class="room__device-control-blk">
+                  <p class="device__name">Light</p>
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                  <div class="device__drop-down-blk"><p>Devices</p></div>
+                </div>
+              </div>
+
+              <div class="device__control-box">
+                <div class="control-box__room-logo-name-blk">
+                  <div class="control-box__img-blk">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"
+                      ></path>
+                      <path
+                        d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"
+                      ></path>
+                      <path d="m2.1 21.8 6.4-6.3"></path>
+                      <path d="m19 5-7 7"></path>
+                    </svg>
+                  </div>
+                  <p class="control-box__heading">Kitchen</p>
+                  <div class="control-box__action-menu-blk">
+                    <svg
+                      class="control-box__ellipsis-vertical"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="1"></circle>
+                      <circle cx="12" cy="5" r="1"></circle>
+                      <circle cx="12" cy="19" r="1"></circle>
+                    </svg>
+                  </div>
+                </div>
+                <div class="room__device-control-blk">
+                  <p class="device__name">Light</p>
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                  <div class="device__drop-down-blk"><p>Devices</p></div>
+                </div>
+              </div>
+
+              <div class="device__control-box">
+                <div class="control-box__room-logo-name-blk">
+                  <div class="control-box__img-blk">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"
+                      ></path>
+                      <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path>
+                      <path d="M12 4v6"></path>
+                      <path d="M2 18h20"></path>
+                    </svg>
+                  </div>
+                  <p class="control-box__heading">Bed Room</p>
+                  <div class="control-box__action-menu-blk">
+                    <svg
+                      class="control-box__ellipsis-vertical"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="1"></circle>
+                      <circle cx="12" cy="5" r="1"></circle>
+                      <circle cx="12" cy="19" r="1"></circle>
+                    </svg>
+                  </div>
+                </div>
+                <div class="room__device-control-blk">
+                  <p class="device__name">Light</p>
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                  <div class="device__drop-down-blk"><p>Devices</p></div>
+                </div>
+              </div>
+
+              <div class="device__control-box">
+                <div class="control-box__room-logo-name-blk">
+                  <div class="control-box__img-blk">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"
+                      ></path>
+                      <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path>
+                      <path d="M12 4v6"></path>
+                      <path d="M2 18h20"></path>
+                    </svg>
+                  </div>
+                  <p class="control-box__heading">Guest Room</p>
+                  <div class="control-box__action-menu-blk">
+                    <svg
+                      class="control-box__ellipsis-vertical"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="1"></circle>
+                      <circle cx="12" cy="5" r="1"></circle>
+                      <circle cx="12" cy="19" r="1"></circle>
+                    </svg>
+                  </div>
+                </div>
+                <div class="room__device-control-blk">
+                  <p class="device__name">Light</p>
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                  <div class="device__drop-down-blk"><p>Devices</p></div>
+                </div>
+              </div>
+
+              <div class="device__control-box">
+                <div class="control-box__room-logo-name-blk">
+                  <div class="control-box__img-blk">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m4 4 2.5 2.5"></path>
+                      <path d="M13.5 6.5a4.95 4.95 0 0 0-7 7"></path>
+                      <path d="M15 5 5 15"></path>
+                      <path d="M14 17v.01"></path>
+                      <path d="M10 16v.01"></path>
+                      <path d="M13 13v.01"></path>
+                      <path d="M16 10v.01"></path>
+                      <path d="M11 20v.01"></path>
+                      <path d="M17 14v.01"></path>
+                      <path d="M20 11v.01"></path>
+                    </svg>
+                  </div>
+                  <p class="control-box__heading">Bath Room A</p>
+                  <div class="control-box__action-menu-blk">
+                    <svg
+                      class="control-box__ellipsis-vertical"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="1"></circle>
+                      <circle cx="12" cy="5" r="1"></circle>
+                      <circle cx="12" cy="19" r="1"></circle>
+                    </svg>
+                  </div>
+                </div>
+                <div class="room__device-control-blk">
+                  <p class="device__name">Light</p>
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                  <div class="device__drop-down-blk"><p>Devices</p></div>
+                </div>
+              </div>
+
+              <div class="device__control-box">
+                <div class="control-box__room-logo-name-blk">
+                  <div class="control-box__img-blk">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m4 4 2.5 2.5"></path>
+                      <path d="M13.5 6.5a4.95 4.95 0 0 0-7 7"></path>
+                      <path d="M15 5 5 15"></path>
+                      <path d="M14 17v.01"></path>
+                      <path d="M10 16v.01"></path>
+                      <path d="M13 13v.01"></path>
+                      <path d="M16 10v.01"></path>
+                      <path d="M11 20v.01"></path>
+                      <path d="M17 14v.01"></path>
+                      <path d="M20 11v.01"></path>
+                    </svg>
+                  </div>
+                  <p class="control-box__heading">Bath Room B</p>
+                  <div class="control-box__action-menu-blk">
+                    <svg
+                      class="control-box__ellipsis-vertical"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="1"></circle>
+                      <circle cx="12" cy="5" r="1"></circle>
+                      <circle cx="12" cy="19" r="1"></circle>
+                    </svg>
+                  </div>
+                </div>
+                <div class="room__device-control-blk">
+                  <p class="device__name">Light</p>
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                  <div class="device__drop-down-blk"><p>Devices</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="device__control-board-ac-blk">
+            <div class="device__control-board-ac">
+              <div class="control-board__ac-heading-switch-blk">
+                <div class="control-board__ac-heading-blk">
+                  <p class="control-board__ac-heading">Air Conditioning</p>
+                </div>
+                <div class="control-board__ac-switch-blk">
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="control-board__ac-temp-blk">
+                <div class="ac__temp-control-blk">
+                  <p class="ac__current-temp">17C</p>
+                  <p class="ac__temp-unit">Celsius</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Account -->
-      <section class="main__user-account-info-blk dashboard-content-block">
-        <section class="user__account-info-blk" id="account">
+      <section
+        class="main__user-account-info-blk dashboard-content-block"
+        id="account-page"
+      >
+        <section class="user__account-info-blk">
           <section class="account__heading-img-blk">
             <div class="account__heading-blk">
               <h2 class="account__heading">Personal Information</h2>
@@ -268,7 +656,10 @@
       </section>
 
       <!-- Notification -->
-      <section class="main__notification-blk dashboard-content-block">
+      <section
+        class="main__notification-blk dashboard-content-block"
+        id="notification-page"
+      >
         <section class="main__notification">
           <div class="notification__icon-info-blk">
             <div class="notification__icon-blk">
@@ -777,7 +1168,10 @@
       </section>
 
       <!-- Billing -->
-      <section class="main__billing-info-blk dashboard-content-block">
+      <section
+        class="main__billing-info-blk dashboard-content-block"
+        id="billing-page"
+      >
         <section class="billing__active-plan-blk">
           <div class="billing__active-plan">
             <div class="active-plan__heading-type-blk">
@@ -838,206 +1232,262 @@
             <p class="payment__history-heading">Billing History</p>
           </div>
           <div class="payment__history-blk">
-
-          <div class="payment__history">
-            <div class="history-box">
-              <p class="history-box__heading">Purchase date</p>
-              <p>September 22, 2026</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">End date</p>
-              <p>September 22, 2027</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Package name</p>
-              <p>Standard plan</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Amount</p>
-              <p>$125.00</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Payment method</p>
-              <div class="history-box__payment-method-img-blk">
-                <img class="payment-method__img" src="/assets/design/paypal-logo-png-2114.png" alt="Paypal" />
+            <div class="payment__history">
+              <div class="history-box">
+                <p class="history-box__heading">Purchase date</p>
+                <p>September 22, 2026</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">End date</p>
+                <p>September 22, 2027</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Package name</p>
+                <p>Standard plan</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Amount</p>
+                <p>$125.00</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Payment method</p>
+                <div class="history-box__payment-method-img-blk">
+                  <img
+                    class="payment-method__img"
+                    src="/assets/design/paypal-logo-png-2114.png"
+                    alt="Paypal"
+                  />
+                </div>
+              </div>
+              <div class="history-box history-box__print-img-blk">
+                <img
+                  class="history-box__print-img"
+                  src="/assets/design/printer-22072.png"
+                  alt="Print-btn"
+                />
               </div>
             </div>
-            <div class="history-box history-box__print-img-blk">
-              <img class="history-box__print-img" src="/assets/design/printer-22072.png" alt="Print-btn" />
-            </div>
-          </div>
 
-          <div class="payment__history">
-            <div class="history-box">
-              <p class="history-box__heading">Purchase date</p>
-              <p>September 22, 2026</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">End date</p>
-              <p>September 22, 2027</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Package name</p>
-              <p>Standard plan</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Amount</p>
-              <p>$125.00</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Payment method</p>
-              <div class="history-box__payment-method-img-blk">
-                <img class="payment-method__img" src="/assets/design/paypal-logo-png-2114.png" alt="Paypal" />
+            <div class="payment__history">
+              <div class="history-box">
+                <p class="history-box__heading">Purchase date</p>
+                <p>September 22, 2026</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">End date</p>
+                <p>September 22, 2027</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Package name</p>
+                <p>Standard plan</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Amount</p>
+                <p>$125.00</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Payment method</p>
+                <div class="history-box__payment-method-img-blk">
+                  <img
+                    class="payment-method__img"
+                    src="/assets/design/paypal-logo-png-2114.png"
+                    alt="Paypal"
+                  />
+                </div>
+              </div>
+              <div class="history-box history-box__print-img-blk">
+                <img
+                  class="history-box__print-img"
+                  src="/assets/design/printer-22072.png"
+                  alt="Print-btn"
+                />
               </div>
             </div>
-            <div class="history-box history-box__print-img-blk">
-              <img class="history-box__print-img" src="/assets/design/printer-22072.png" alt="Print-btn" />
-            </div>
-          </div>
 
-          <div class="payment__history">
-            <div class="history-box">
-              <p class="history-box__heading">Purchase date</p>
-              <p>September 22, 2026</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">End date</p>
-              <p>September 22, 2027</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Package name</p>
-              <p>Standard plan</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Amount</p>
-              <p>$125.00</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Payment method</p>
-              <div class="history-box__payment-method-img-blk">
-                <img class="payment-method__img" src="/assets/design/paypal-logo-png-2114.png" alt="Paypal" />
+            <div class="payment__history">
+              <div class="history-box">
+                <p class="history-box__heading">Purchase date</p>
+                <p>September 22, 2026</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">End date</p>
+                <p>September 22, 2027</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Package name</p>
+                <p>Standard plan</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Amount</p>
+                <p>$125.00</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Payment method</p>
+                <div class="history-box__payment-method-img-blk">
+                  <img
+                    class="payment-method__img"
+                    src="/assets/design/paypal-logo-png-2114.png"
+                    alt="Paypal"
+                  />
+                </div>
+              </div>
+              <div class="history-box history-box__print-img-blk">
+                <img
+                  class="history-box__print-img"
+                  src="/assets/design/printer-22072.png"
+                  alt="Print-btn"
+                />
               </div>
             </div>
-            <div class="history-box history-box__print-img-blk">
-              <img class="history-box__print-img" src="/assets/design/printer-22072.png" alt="Print-btn" />
-            </div>
-          </div>
 
-          <div class="payment__history">
-            <div class="history-box">
-              <p class="history-box__heading">Purchase date</p>
-              <p>September 22, 2026</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">End date</p>
-              <p>September 22, 2027</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Package name</p>
-              <p>Standard plan</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Amount</p>
-              <p>$125.00</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Payment method</p>
-              <div class="history-box__payment-method-img-blk">
-                <img class="payment-method__img" src="/assets/design/paypal-logo-png-2114.png" alt="Paypal" />
+            <div class="payment__history">
+              <div class="history-box">
+                <p class="history-box__heading">Purchase date</p>
+                <p>September 22, 2026</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">End date</p>
+                <p>September 22, 2027</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Package name</p>
+                <p>Standard plan</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Amount</p>
+                <p>$125.00</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Payment method</p>
+                <div class="history-box__payment-method-img-blk">
+                  <img
+                    class="payment-method__img"
+                    src="/assets/design/paypal-logo-png-2114.png"
+                    alt="Paypal"
+                  />
+                </div>
+              </div>
+              <div class="history-box history-box__print-img-blk">
+                <img
+                  class="history-box__print-img"
+                  src="/assets/design/printer-22072.png"
+                  alt="Print-btn"
+                />
               </div>
             </div>
-            <div class="history-box history-box__print-img-blk">
-              <img class="history-box__print-img" src="/assets/design/printer-22072.png" alt="Print-btn" />
-            </div>
-          </div>
 
-
-          <div class="payment__history">
-            <div class="history-box">
-              <p class="history-box__heading">Purchase date</p>
-              <p>September 22, 2026</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">End date</p>
-              <p>September 22, 2027</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Package name</p>
-              <p>Standard plan</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Amount</p>
-              <p>$125.00</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Payment method</p>
-              <div class="history-box__payment-method-img-blk">
-                <img class="payment-method__img" src="/assets/design/paypal-logo-png-2114.png" alt="Paypal" />
+            <div class="payment__history">
+              <div class="history-box">
+                <p class="history-box__heading">Purchase date</p>
+                <p>September 22, 2026</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">End date</p>
+                <p>September 22, 2027</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Package name</p>
+                <p>Standard plan</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Amount</p>
+                <p>$125.00</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Payment method</p>
+                <div class="history-box__payment-method-img-blk">
+                  <img
+                    class="payment-method__img"
+                    src="/assets/design/paypal-logo-png-2114.png"
+                    alt="Paypal"
+                  />
+                </div>
+              </div>
+              <div class="history-box history-box__print-img-blk">
+                <img
+                  class="history-box__print-img"
+                  src="/assets/design/printer-22072.png"
+                  alt="Print-btn"
+                />
               </div>
             </div>
-            <div class="history-box history-box__print-img-blk">
-              <img class="history-box__print-img" src="/assets/design/printer-22072.png" alt="Print-btn" />
-            </div>
-          </div>
 
-          <div class="payment__history">
-            <div class="history-box">
-              <p class="history-box__heading">Purchase date</p>
-              <p>September 22, 2026</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">End date</p>
-              <p>September 22, 2027</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Package name</p>
-              <p>Standard plan</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Amount</p>
-              <p>$125.00</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Payment method</p>
-              <div class="history-box__payment-method-img-blk">
-                <img class="payment-method__img" src="/assets/design/paypal-logo-png-2114.png" alt="Paypal" />
+            <div class="payment__history">
+              <div class="history-box">
+                <p class="history-box__heading">Purchase date</p>
+                <p>September 22, 2026</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">End date</p>
+                <p>September 22, 2027</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Package name</p>
+                <p>Standard plan</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Amount</p>
+                <p>$125.00</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Payment method</p>
+                <div class="history-box__payment-method-img-blk">
+                  <img
+                    class="payment-method__img"
+                    src="/assets/design/paypal-logo-png-2114.png"
+                    alt="Paypal"
+                  />
+                </div>
+              </div>
+              <div class="history-box history-box__print-img-blk">
+                <img
+                  class="history-box__print-img"
+                  src="/assets/design/printer-22072.png"
+                  alt="Print-btn"
+                />
               </div>
             </div>
-            <div class="history-box history-box__print-img-blk">
-              <img class="history-box__print-img" src="/assets/design/printer-22072.png" alt="Print-btn" />
-            </div>
-          </div>
 
-          <div class="payment__history">
-            <div class="history-box">
-              <p class="history-box__heading">Purchase date</p>
-              <p>September 22, 2026</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">End date</p>
-              <p>September 22, 2027</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Package name</p>
-              <p>Standard plan</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Amount</p>
-              <p>$125.00</p>
-            </div>
-            <div class="history-box">
-              <p class="history-box__heading">Payment method</p>
-              <div class="history-box__payment-method-img-blk">
-                <img class="payment-method__img" src="/assets/design/paypal-logo-png-2114.png" alt="Paypal" />
+            <div class="payment__history">
+              <div class="history-box">
+                <p class="history-box__heading">Purchase date</p>
+                <p>September 22, 2026</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">End date</p>
+                <p>September 22, 2027</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Package name</p>
+                <p>Standard plan</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Amount</p>
+                <p>$125.00</p>
+              </div>
+              <div class="history-box">
+                <p class="history-box__heading">Payment method</p>
+                <div class="history-box__payment-method-img-blk">
+                  <img
+                    class="payment-method__img"
+                    src="/assets/design/paypal-logo-png-2114.png"
+                    alt="Paypal"
+                  />
+                </div>
+              </div>
+              <div class="history-box history-box__print-img-blk">
+                <img
+                  class="history-box__print-img"
+                  src="/assets/design/printer-22072.png"
+                  alt="Print-btn"
+                />
               </div>
             </div>
-            <div class="history-box history-box__print-img-blk">
-              <img class="history-box__print-img" src="/assets/design/printer-22072.png" alt="Print-btn" />
-            </div>
-          </div>
           </div>
         </section>
       </section>
     </main>
+
+    <script src="/js/dashboard-script.js"></script>
   </body>
 </html>

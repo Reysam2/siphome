@@ -38,7 +38,7 @@ form.addEventListener('submit', (e) => {
     userData.isLoggedIn = true;
     localStorage.setItem('userData', JSON.stringify(userData));
 
-    window.location.href = '../index.html';
+    window.location.href = '../pages/dashboard.html';
   }
 
   else {

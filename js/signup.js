@@ -80,7 +80,7 @@ form.addEventListener('submit', (e) => {
 
     localStorage.setItem('userData', JSON.stringify(userData))
     setTimeout(() => {
-      window.location.href = '../index.html';
+      window.location.href = '../pages/signin.html';
     }, 1000)
 
   }
