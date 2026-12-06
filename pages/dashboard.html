@@ -161,7 +161,6 @@
 
             <li class="side-nav__list-item">
               <div class="svg-blk icon__security-blk">
-       
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   class="icon__security"
@@ -170,7 +169,7 @@
                   viewBox="0 0 24 24"
                 >
                   <path d="M0 0h24v24H0z" fill="none" />
-                  <path 
+                  <path
                     d="M12 12h7c-.53 4.11-3.28 7.78-7 8.92zH5V6.3l7-3.11M12 1L3 5v6c0 5.55 3.84 10.73 9 12c5.16-1.27 9-6.45 9-12V5z"
                   />
                 </svg>
@@ -1506,9 +1505,123 @@
         </section>
       </section>
 
-      <section class="main__security-info-blk dashboard-content-block"
-        id="security-page">
+      <section
+        class="main__security-info-blk dashboard-content-block"
+        id="security-page"
+      >
+        <div class="security__info-blk">
+          <div class="security__info-heading-blk">
+            <p class="security__info-heading">Security</p>
+            <p class="security__info-text">
+              Cameras, sensors and alert management.
+            </p>
+          </div>
 
+          <div class="security__control-blk">
+            <!-- Front-door - security__control-box-blk -->
+            <div class="security__control-box-blk">
+              <div class="security__control-box">
+                <div class="security__control-info">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    viewBox="-1 0 24 24"
+                  >
+                    <rect
+                      width="18"
+                      height="11"
+                      x="3"
+                      y="11"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <p class="security__control-heading">Door Lock</p>
+                </div>
+                <div class="security__control-switch-blk">
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="security__control-text-blk">
+                <p class="security__control-text">Front door is locked.</p>
+              </div>
+            </div>
+
+            <!-- Cameras - security__control-box-blk -->
+            <div class="security__control-box-blk">
+              <div class="security__control-box">
+                <div class="security__control-info">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"
+                    ></path>
+                    <circle cx="12" cy="13" r="3"></circle>
+                  </svg>
+                  <p class="security__control-heading">Cameras</p>
+                </div>
+                <div class="security__control-switch-blk">
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="security__control-text-blk">
+                <p class="security__control-text">All cameras recording.</p>
+              </div>
+            </div>
+
+            <!-- Alarm - security__control-box-blk -->
+            <div class="security__control-box-blk">
+              <div class="security__control-box">
+                <div class="security__control-info">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
+                    <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+                  </svg>
+                  <p class="security__control-heading">Alarm</p>
+                </div>
+                <div class="security__control-switch-blk">
+                  <div class="device__switch-blk">
+                    <span class="device__switch"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="security__control-text-blk">
+                <p class="security__control-text">System disarmed.</p>
+              </div>
+            </div>
+          </div>
+          <div></div>
+        </div>
       </section>
     </main>
 
