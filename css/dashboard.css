@@ -1170,6 +1170,41 @@
   color: var(--secondary-clr-grey)
 }
 
+.security__activity-blk {
+  margin-top: 2rem; 
+  min-height: 20rem;
+  min-width: 100%;
+  padding:2%;
+  border-radius: 1rem;
+  border: 0.1rem solid var(--lt-clr-gray);
+  background-color: var(--primary-clr-glass-white);
+  box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5)
+}
+
+.security__activity-heading-blk {
+  min-height: 3rem; 
+  display: flex;
+  align-items: center;
+}
+
+.security__activity-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--primary-clr-black);
+}
+
+.security__recent-activity-blk {
+  margin-top: 1rem; 
+}
+
+.security__recent-activity {
+  min-width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+  color: var(--secondary-clr-grey);
+  font-size: 1.7rem;
+}
 
 /* Cascaded Utilities */
 .dashboard-active-page {
