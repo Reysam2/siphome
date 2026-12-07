@@ -28,6 +28,10 @@ const pages = {
   security: document.querySelector('#security-page'),
 }
 
+// Default home page
+const defaultPage = pages['home']
+defaultPage.classList.add('dashboard-active-page')
+
 
 function displayPageContent(navLink) {
   if (navLink) {
@@ -38,12 +42,15 @@ function displayPageContent(navLink) {
         if (page) page.classList.remove('dashboard-active-page');
       })
 
+
       // Add active class to the corresponding page
       const selectedPage = pages[navLink.id]
 
       if (selectedPage) {
         selectedPage.classList.add('dashboard-active-page');
       }
+
+
     })
   }
 }
