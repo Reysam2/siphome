@@ -1201,7 +1201,7 @@
 
 /* Cascaded Utilities */
 .dashboard-active-page {
-  display: flex;
+  display: flex!important;
   flex-direction: column;
   transition: all 0.125s ease-out;
 }
