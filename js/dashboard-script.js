@@ -21,9 +21,11 @@
 const navItems = document.querySelectorAll('.side-nav__list-item')
 
 const pages = {
+  home: document.querySelector('#home-page'),
   account: document.querySelector('#account-page'),
   notification: document.querySelector('#notification-page'),
-  billing: document.querySelector('#billing-page')
+  billing: document.querySelector('#billing-page'),
+  security: document.querySelector('#security-page'),
 }
 
 

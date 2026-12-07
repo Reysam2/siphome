@@ -192,9 +192,14 @@
 /* HOME */
 
 .main__user-home-info-blk {
-  width: 100%;
+  width: 80%;
   padding: 3%;
   overflow-y: scroll;
+  display: grid;
+  place-items: center;
+  background-color: var(--primary-clr-glass-white);
+  border-left: 0.1rem solid var(--primary-clr-glass-white);
+  box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
   display: none;
 }
 
@@ -460,34 +465,29 @@
   align-items: start;
   justify-content: end;
   justify-self: flex-end;
-  /* border: var(--outline); */
   padding: 3%;
-  background: var(--primary-clr-white);
+  background-color: var(--primary-clr-glass-white);
+  border-left: 0.1rem solid var(--primary-clr-glass-white);
+  box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
   display: none;
 }
 
 .user__account-info-blk {
   width: 100%;
   min-height: 100%;
-  background-color: var(--primary-clr-white);
   display: flex;
-  /* border: var(--outline); */
   flex-direction: column;
-
 }
 
 .account__heading-img-blk {
   max-width: 50rem;
   height: 18rem;
-  /* border: var(--outline); */
   margin-bottom: 1.5rem
 }
 
 .account__heading-blk {
   min-width: 100%;
   height: 4rem;
-  /* background-color: yellow; */
-  /* border: var(--outline); */
   margin-bottom: 2rem
 }
 
@@ -497,10 +497,7 @@
 }
 
 .account__img-info-blk {
-  /* width: 50rem; */
-  /* background-color: gray; */
   height: 10rem;
-  /* border: var(--outline); */
   display: flex;
 }
 
@@ -508,7 +505,6 @@
 .account__img-blk {
   min-width: 8rem;
   height: 8rem;
-  /* border: var(--outline); */
   border-radius: 50%;
   display: flex;
   align-self: center;
@@ -528,7 +524,6 @@
   justify-content: center;
   color: var(--secondary-clr-grey);
   font-size: 1.3rem;
-  /* background-color: green; */
 }
 
 .img__info-photo-btn {
@@ -544,10 +539,9 @@
   width: 100%;
   height: 28rem;
   display: flex;
-  /* justify-content: center; */
-  background-color: rgb(243, 233, 232);
   gap: 5rem;
   background-color: var(--primary-clr-white);
+  background-color: var(--primary-clr-glass-white);
 }
 
 
@@ -589,6 +583,8 @@
   grid-template: minmax(6rem, 8rem) 50px 10rem / 1fr;
   background-color: var(--lt-clr-gray);
   overflow: hidden;
+  border-left: 0.1rem solid var(--primary-clr-glass-white);
+  box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
   background-color: var(--primary-clr-glass-white);
   display: none;
 }
@@ -822,8 +818,9 @@
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: repeat(2, 1fr);
-  background-color: var(--primary-clr-gray-50);
-  border-left: 0.2rem solid var(--primary-clr-ash);
+  background-color: var(--primary-clr-glass-white);
+  border-left: 0.1rem solid var(--primary-clr-glass-white);
+  box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
   place-items: center;
   display: none;
 }
@@ -953,8 +950,6 @@
 
   text-align: center;
   border-radius: 4rem;
-  /* font-size: 1.5rem; */
-
   pointer-events: none;
 }
 
@@ -969,8 +964,6 @@
 .paypal-img {
   height: auto;
   width: 100%;
-  ;
-  ;
 }
 
 .plan__change-payment {
@@ -1001,7 +994,6 @@
 .payment__history-heading {
   font-size: 1.8rem;
   font-weight: bold;
-
 }
 
 .billing__payment-history-blk {
@@ -1091,9 +1083,10 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--primary-clr-gray-50);
+  background-color: var(--primary-clr-glass-white);
   border-left: 0.1rem solid var(--primary-clr-glass-white);
-  box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5)
+  box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
+  display: none;
 }
 
 
@@ -1171,10 +1164,10 @@
 }
 
 .security__activity-blk {
-  margin-top: 2rem; 
+  margin-top: 2rem;
   min-height: 20rem;
   min-width: 100%;
-  padding:2%;
+  padding: 2%;
   border-radius: 1rem;
   border: 0.1rem solid var(--lt-clr-gray);
   background-color: var(--primary-clr-glass-white);
@@ -1182,7 +1175,7 @@
 }
 
 .security__activity-heading-blk {
-  min-height: 3rem; 
+  min-height: 3rem;
   display: flex;
   align-items: center;
 }
@@ -1194,7 +1187,7 @@
 }
 
 .security__recent-activity-blk {
-  margin-top: 1rem; 
+  margin-top: 1rem;
 }
 
 .security__recent-activity {
@@ -1208,6 +1201,7 @@
 
 /* Cascaded Utilities */
 .dashboard-active-page {
-  display: block;
-  transition: all 0.125s ease-out
+  display: flex;
+  flex-direction: column;
+  transition: all 0.125s ease-out;
 }
