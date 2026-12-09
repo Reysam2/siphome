@@ -29,8 +29,11 @@ const pages = {
 }
 
 // Default home page
-const defaultPage = pages['home']
+const defaultPage = pages['home'];
+if(defaultPage) {
 defaultPage.classList.add('dashboard-active-page')
+
+}
 
 
 function displayPageContent(navLink) {

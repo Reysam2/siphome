@@ -200,7 +200,6 @@
   background-color: var(--primary-clr-glass-white);
   border-left: 0.1rem solid var(--primary-clr-glass-white);
   box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
-  display: none;
 }
 
 .user__home-info-blk {
@@ -469,7 +468,6 @@
   background-color: var(--primary-clr-glass-white);
   border-left: 0.1rem solid var(--primary-clr-glass-white);
   box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
-  display: none;
 }
 
 .user__account-info-blk {
@@ -586,7 +584,6 @@
   border-left: 0.1rem solid var(--primary-clr-glass-white);
   box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
   background-color: var(--primary-clr-glass-white);
-  display: none;
 }
 
 .main__notification {
@@ -822,7 +819,6 @@
   border-left: 0.1rem solid var(--primary-clr-glass-white);
   box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
   place-items: center;
-  display: none;
 }
 
 .billing__active-plan-blk {
@@ -1086,7 +1082,6 @@
   background-color: var(--primary-clr-glass-white);
   border-left: 0.1rem solid var(--primary-clr-glass-white);
   box-shadow: 0.1rem 0.1rem 0.5rem rgba(0, 0, 0, 0.5);
-  display: none;
 }
 
 
@@ -1201,7 +1196,37 @@
 
 /* Cascaded Utilities */
 .dashboard-active-page {
-  display: flex!important;
-  flex-direction: column;
   transition: all 0.125s ease-out;
+}
+
+
+/* Hide all dashboard pages initially */
+.main__user-home-info-blk,
+.main__user-account-info-blk,
+.main__notification-blk,
+.main__billing-info-blk,
+.main__security-info-blk {
+    display: none;
+}
+
+/* Display active pages using their intended layouts */
+
+.main__user-home-info-blk.dashboard-active-page {
+    display: grid;
+}
+
+.main__user-account-info-blk.dashboard-active-page {
+    display: flex;
+}
+
+.main__notification-blk.dashboard-active-page {
+    display: grid;
+}
+
+.main__billing-info-blk.dashboard-active-page {
+    display: grid;
+}
+
+.main__security-info-blk.dashboard-active-page {
+    display: flex;
 }
